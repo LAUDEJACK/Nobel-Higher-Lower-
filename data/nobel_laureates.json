@@ -1,0 +1,307 @@
+[
+  {
+    "id": 1,
+    "name": "Marie Curie",
+    "image_slug": "marie_curie.jpg",
+    "total_prizes": 2,
+    "bio": {
+      "en": "Pioneer in radioactivity research, she was the first person to win two Nobel Prizes in different scientific fields.",
+      "pt": "Pioneira nas pesquisas sobre radioatividade, foi a primeira pessoa a ganhar dois Prêmios Nobel em campos científicos diferentes."
+    },
+    "prizes": [
+      {
+        "category": {"en": "Physics", "pt": "Física"},
+        "year": 1903,
+        "rationale": {
+          "en": "Research on radiation phenomena.",
+          "pt": "Pesquisas sobre os fenômenos da radiação."
+        }
+      },
+      {
+        "category": {"en": "Chemistry", "pt": "Química"},
+        "year": 1911,
+        "rationale": {
+          "en": "Discovery of radium and polonium.",
+          "pt": "Descoberta dos elementos rádio e polônio."
+        }
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Albert Einstein",
+    "image_slug": "albert_einstein.jpg",
+    "total_prizes": 1,
+    "bio": {
+      "en": "Theoretical physicist who developed the theory of relativity, one of the two pillars of modern physics.",
+      "pt": "Físico teórico que desenvolveu a teoria da relatividade, um dos dois pilares da física moderna."
+    },
+    "prizes": [
+      {
+        "category": {"en": "Physics", "pt": "Física"},
+        "year": 1921,
+        "rationale": {
+          "en": "Discovery of the law of the photoelectric effect.",
+          "pt": "Descoberta da lei do efeito fotoelétrico."
+        }
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Alan Turing",
+    "image_slug": "alan_turing.jpg",
+    "total_prizes": 1,
+    "bio": {
+      "en": "Father of modern theoretical computer science and AI. Honored posthumously via the Turing Award legacy.",
+      "pt": "Pai da ciência da computação teórica e da IA. Homenageado postumamente com o legado do Prêmio Turing."
+    },
+    "prizes": [
+      {
+        "category": {"en": "Computer Science (Turing Legacy)", "pt": "Computação (Legado Turing)"},
+        "year": 1936,
+        "rationale": {
+          "en": "Formalization of algorithms with the Turing Machine.",
+          "pt": "Formalização de algoritmos com a Máquina de Turing."
+        }
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Geoffrey Hinton",
+    "image_slug": "geoffrey_hinton.jpg",
+    "total_prizes": 2,
+    "bio": {
+      "en": "Godfather of AI, awarded for foundational work on deep neural networks across computing and physics.",
+      "pt": "Padrinho da IA, premiado por trabalhos fundamentais em redes neurais profundas na computação e física."
+    },
+    "prizes": [
+      {
+        "category": {"en": "Computer Science (Turing Award)", "pt": "Computação (Prêmio Turing)"},
+        "year": 2018,
+        "rationale": {
+          "en": "Breakthroughs in deep neural networks.",
+          "pt": "Avanços conceituais em redes neurais profundas."
+        }
+      },
+      {
+        "category": {"en": "Physics", "pt": "Física"},
+        "year": 2024,
+        "rationale": {
+          "en": "Inventions enabling machine learning with neural networks.",
+          "pt": "Invenções que permitem o aprendizado de máquina."
+        }
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "J. Robert Oppenheimer",
+    "image_slug": "robert_oppenheimer.jpg",
+    "total_prizes": 0,
+    "bio": {
+      "en": "Director of the Manhattan Project. Nominated three times for the Nobel Prize in Physics but never won.",
+      "pt": "Diretor do Projeto Manhattan. Indicado três vezes ao Nobel de Física, mas nunca venceu."
+    },
+    "prizes": []
+  },
+  {
+    "id": 6,
+    "name": "Linus Pauling",
+    "image_slug": "linus_pauling.jpg",
+    "total_prizes": 2,
+    "bio": {
+      "en": "One of the greatest chemists in history, and the only person to win two unshared Nobel Prizes.",
+      "pt": "Um dos maiores químicos da história, e a única pessoa a ganhar dois Prêmios Nobel não compartilhados."
+    },
+    "prizes": [
+      {
+        "category": {"en": "Chemistry", "pt": "Química"},
+        "year": 1954,
+        "rationale": {
+          "en": "Research into the nature of the chemical bond.",
+          "pt": "Pesquisas sobre a natureza da ligação química."
+        }
+      },
+      {
+        "category": {"en": "Peace", "pt": "Paz"},
+        "year": 1962,
+        "rationale": {
+          "en": "Campaign against nuclear weapons testing.",
+          "pt": "Campanha contra os testes de armas nucleares."
+        }
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "John Bardeen",
+    "image_slug": "john_bardeen.jpg",
+    "total_prizes": 2,
+    "bio": {
+      "en": "The only person to win the Nobel Prize in Physics twice.",
+      "pt": "A única pessoa a vencer o Prêmio Nobel de Física duas vezes."
+    },
+    "prizes": [
+      {
+        "category": {"en": "Physics", "pt": "Física"},
+        "year": 1956,
+        "rationale": {
+          "en": "Invention of the transistor.",
+          "pt": "Invenção do transístor."
+        }
+      },
+      {
+        "category": {"en": "Physics", "pt": "Física"},
+        "year": 1972,
+        "rationale": {
+          "en": "Fundamental theory of superconductivity (BCS theory).",
+          "pt": "Teoria fundamental da supercondutividade."
+        }
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Alexander Fleming",
+    "image_slug": "alexander_fleming.jpg",
+    "total_prizes": 1,
+    "bio": {
+      "en": "Physician and microbiologist who discovered penicillin, saving millions of lives.",
+      "pt": "Médico e microbiologista que descobriu a penicilina, salvando milhões de vidas."
+    },
+    "prizes": [
+      {
+        "category": {"en": "Medicine", "pt": "Medicina"},
+        "year": 1945,
+        "rationale": {
+          "en": "Discovery of penicillin and its curative effect in infectious diseases.",
+          "pt": "Descoberta da penicilina e seu efeito curativo em doenças infecciosas."
+        }
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Richard Feynman",
+    "image_slug": "richard_feynman.jpg",
+    "total_prizes": 1,
+    "bio": {
+      "en": "Theoretical physicist known for his work in quantum electrodynamics and popularizing science.",
+      "pt": "Físico teórico conhecido por seu trabalho em eletrodinâmica quântica e pela divulgação científica."
+    },
+    "prizes": [
+      {
+        "category": {"en": "Physics", "pt": "Física"},
+        "year": 1965,
+        "rationale": {
+          "en": "Fundamental work in quantum electrodynamics.",
+          "pt": "Trabalho fundamental em eletrodinâmica quântica."
+        }
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Rosalind Franklin",
+    "image_slug": "rosalind_franklin.jpg",
+    "total_prizes": 0,
+    "bio": {
+      "en": "Chemist whose X-ray diffraction work was critical to discovering DNA's structure. Unfairly excluded from Nobel consideration posthumously.",
+      "pt": "Química cujas imagens de difração de raios-X foram cruciais para a descoberta da estrutura do DNA. Injustamente não premiada postumamente."
+    },
+    "prizes": []
+  },
+  {
+    "id": 11,
+    "name": "Niels Bohr",
+    "image_slug": "niels_bohr.jpg",
+    "total_prizes": 1,
+    "bio": {
+      "en": "Foundational figure in quantum mechanics who developed the Bohr model of the atom.",
+      "pt": "Figura fundamental da mecânica quântica que desenvolveu o modelo atômico de Bohr."
+    },
+    "prizes": [
+      {
+        "category": {"en": "Physics", "pt": "Física"},
+        "year": 1922,
+        "rationale": {
+          "en": "Services in the investigation of the structure of atoms and radiation.",
+          "pt": "Serviços na investigação da estrutura dos átomos e da radiação."
+        }
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Tim Berners-Lee",
+    "image_slug": "tim_berners_lee.jpg",
+    "total_prizes": 1,
+    "bio": {
+      "en": "Computer scientist best known as the inventor of the World Wide Web.",
+      "pt": "Cientista da computação conhecido principalmente como o criador da World Wide Web (WWW)."
+    },
+    "prizes": [
+      {
+        "category": {"en": "Computer Science (Turing Award)", "pt": "Computação (Prêmio Turing)"},
+        "year": 2016,
+        "rationale": {
+          "en": "Inventing the World Wide Web, the first web browser, and fundamental protocols.",
+          "pt": "Invenção da World Wide Web, do primeiro navegador e dos protocolos fundamentais."
+        }
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Katalin Karikó",
+    "image_slug": "katalin_kariko.jpg",
+    "total_prizes": 1,
+    "bio": {
+      "en": "Biochemist whose discoveries concerning nucleoside base modifications enabled effective mRNA vaccines against COVID-19.",
+      "pt": "Bioquímica cujas descobertas sobre modificações de bases de nucleosídeos permitiram vacinas eficazes de mRNA contra a COVID-19."
+    },
+    "prizes": [
+      {
+        "category": {"en": "Medicine", "pt": "Medicina"},
+        "year": 2023,
+        "rationale": {
+          "en": "Discoveries enabling the development of effective mRNA vaccines.",
+          "pt": "Descobertas que permitiram o desenvolvimento de vacinas eficazes de mRNA."
+        }
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Stephen Hawking",
+    "image_slug": "stephen_hawking.jpg",
+    "total_prizes": 0,
+    "bio": {
+      "en": "Theoretical physicist and cosmologist famous for Hawking radiation. Never won a Nobel as theoretical predictions were not observationally confirmed during his lifetime.",
+      "pt": "Físico teórico e cosmólogo famoso pela radiação Hawking. Nunca venceu o Nobel pois suas teorias não foram confirmadas observacionalmente durante sua vida."
+    },
+    "prizes": []
+  },
+  {
+    "id": 15,
+    "name": "Jennifer Doudna",
+    "image_slug": "jennifer_doudna.jpg",
+    "total_prizes": 1,
+    "bio": {
+      "en": "Biochemist who co-developed CRISPR-Cas9, a groundbreaking tool for genome editing.",
+      "pt": "Bioquímica que desenvolveu em conjunto o CRISPR-Cas9, uma ferramenta revolucionária para edição genética."
+    },
+    "prizes": [
+      {
+        "category": {"en": "Chemistry", "pt": "Química"},
+        "year": 2020,
+        "rationale": {
+          "en": "Development of a method for genome editing (CRISPR-Cas9).",
+          "pt": "Desenvolvimento de um método de edição genômica (CRISPR-Cas9)."
+        }
+      }
+    ]
+  }
+]
